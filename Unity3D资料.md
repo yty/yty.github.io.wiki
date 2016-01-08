@@ -18,3 +18,7 @@ http://www.cnblogs.com/easyfrog/p/3415151.html
 Unity中HideInInspector和SerializeField以及Serializable
 http://www.cnblogs.com/nsky/p/4476279.html
 http://blogs.unity3d.com/cn/2014/06/24/serialization-in-unity/
+
+###c####
+深拷贝与浅拷贝
+http://www.cnblogs.com/lidabo/archive/2012/03/12/2392301.html
