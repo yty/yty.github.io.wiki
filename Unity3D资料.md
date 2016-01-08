@@ -13,3 +13,8 @@ http://forum.unity3d.com/threads/standard-shader-with-vertex-colors.316529/
 
 DirectShow 制作在Unity3D中可以设置进度的视频播放插件
 http://www.cnblogs.com/easyfrog/p/3415151.html
+
+###editor###
+Unity中HideInInspector和SerializeField以及Serializable
+http://www.cnblogs.com/nsky/p/4476279.html
+http://blogs.unity3d.com/cn/2014/06/24/serialization-in-unity/
