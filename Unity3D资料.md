@@ -25,3 +25,6 @@ http://www.cnblogs.com/lidabo/archive/2012/03/12/2392301.html
 
 terry:通用的深拷贝的方法有局限，unity3d自己的类型无法支持。
 http://forum.unity3d.com/threads/vector3-not-serializable.7766/
+
+###php上传图片分享###
+http://blog.csdn.net/he_wen_jian/article/details/41687033
