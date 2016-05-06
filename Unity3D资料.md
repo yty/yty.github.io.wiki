@@ -26,14 +26,38 @@ http://www.cnblogs.com/lidabo/archive/2012/03/12/2392301.html
 terry:通用的深拷贝的方法有局限，unity3d自己的类型无法支持。
 http://forum.unity3d.com/threads/vector3-not-serializable.7766/
 
-###php上传图片分享###
+###post与request###
+php上传图片分享
 http://blog.csdn.net/he_wen_jian/article/details/41687033
 
-u3d 平滑lookat 脚本
-http://blog.csdn.net/nnsword/article/details/13060079
+Unity3d 资源断点下载(带流程图)
+http://blog.csdn.net/pdw_jsp/article/details/50143757
+
+unity3d 关于断点下载和整个下载(用于更新)
+http://blog.csdn.net/yutyliu/article/details/24346459
+
+###UI###
+在Unity中使用UGUI修改Mesh绘制几何图形(VertexHelper )
+http://www.cnblogs.com/jeason1997/p/5130413.html
+
+鼠标穿透UI问题（Unity官方的解决方法）
+http://www.cnblogs.com/fly-100/p/4570366.html
+
+UGUI射线检测
+http://blog.csdn.net/lyh916/article/details/50947026
+
+### Blog###
+秦元培
+http://qinyuanpei.com/
 
 国内不错的unity3d blog 
 http://blog.csdn.net/langresser/article/category/1748961
+
+
+### MISC###
+
+u3d 平滑lookat 脚本
+http://blog.csdn.net/nnsword/article/details/13060079
 
 shader遮挡显示
 http://blog.sina.com.cn/s/blog_89d90b7c0102vvd9.html
