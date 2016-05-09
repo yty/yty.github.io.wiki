@@ -1,3 +1,10 @@
+###android###
+unity开发android游戏（一）搭建Unity安卓开发环境
+http://blog.csdn.net/chenggong2dm/article/details/20654075
+
+Unity开发Android游戏（二）Hello world！
+http://blog.csdn.net/chenggong2dm/article/details/21875185
+
 ###shader###
 
 shader使用顶点颜色(官方文档)
