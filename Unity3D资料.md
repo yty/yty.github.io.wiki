@@ -75,3 +75,12 @@ http://forum.unity3d.com/threads/new-genesis-3d-engine-unitys-rip-off.212477/
 ###shader初始化###
 UNITY_INITIALIZE_OUTPUT(Input, o);
 
+###RenderTexture转Texture2D###
+```
+RenderTexture rendTex = tex as RenderTexture;
+Texture2D tex2D = new Texture2D(rendTex.width, rendTex.height);
+RenderTexture.active = rendTex;
+tex2D.ReadPixels(new Rect(0, 0, rendTex.width, rendTex.height), 0, 0);
+tex2D.Apply();
+RenderTexture.active = null;
+```
