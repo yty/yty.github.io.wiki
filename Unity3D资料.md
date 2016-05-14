@@ -5,6 +5,24 @@ http://blog.csdn.net/chenggong2dm/article/details/20654075
 Unity开发Android游戏（二）Hello world！
 http://blog.csdn.net/chenggong2dm/article/details/21875185
 
+
+###VR###
+https://github.com/eseedo/VRCourse/tree/master/Unity%205.3-VR
+
+https://developer.oculus.com/documentation/game-engines/latest/concepts/unity-ovrplugin-132/
+
+https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-troublesh-device-run-app-outside/
+
+https://unity3d.com/cn/learn/tutorials/topics/virtual-reality/vr-overview
+
+https://unity3d.com/cn/learn/tutorials/topics/virtual-reality/deploying-your-vr-project
+
+http://blog.sina.com.cn/s/articlelist_1263924870_0_1.html
+
+http://blog.csdn.net/hermanncain/article/category/6147994
+
+http://blog.csdn.net/zscjob/article/month/2016/04
+
 ###shader###
 
 shader使用顶点颜色(官方文档)
