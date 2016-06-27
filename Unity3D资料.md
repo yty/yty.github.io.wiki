@@ -101,4 +101,57 @@ RenderTexture.active = rendTex;
 tex2D.ReadPixels(new Rect(0, 0, rendTex.width, rendTex.height), 0, 0);
 tex2D.Apply();
 RenderTexture.active = null;
+
+```
+
+###runtime下获取内存大小###
+http://posposi.blog.fc2.com/blog-entry-224.html
+https://www.ptt.cc/bbs/GameDesign/M.1421152685.A.FAB.html
+```
+[StructLayout(LayoutKind.Sequential)]
+    private struct MemInfo
+    {
+        public uint cb;
+        public uint PageFaultCount;
+
+//! 64bit version ?
+//! http://feedback.unity3d.com/suggestions/additional-define-variables
+#if (UNITY_64 || UNITY_EDITOR_64)
+
+        public ulong PeakWorkingSetSize;
+        public ulong WorkingSetSize;
+        public ulong QuotaPeakPagedPoolUsage;
+        public ulong QuotaPagedPoolUsage;
+        public ulong QuotaPeakNonPagedPoolUsage;
+        public ulong QuotaNonPagedPoolUsage;
+        public ulong PagefileUsage;
+        public ulong PeakPagefileUsage;
+
+#else
+
+        public uint PeakWorkingSetSize;
+        public uint WorkingSetSize;
+        public uint QuotaPeakPagedPoolUsage;
+        public uint QuotaPagedPoolUsage;
+        public uint QuotaPeakNonPagedPoolUsage;
+        public uint QuotaNonPagedPoolUsage;
+        public uint PagefileUsage;
+        public uint PeakPagefileUsage;
+
+#endif
+    }
+
+    [DllImport("psapi.dll", SetLastError = true)]
+    static extern bool GetProcessMemoryInfo(IntPtr hProcess,
+        out MemInfo info, uint cb);
+
+    MemInfo _memInfo = new MemInfo();
+
+    IntPtr hWnd = System.Diagnostics.Process.GetCurrentProcess().Handle;
+    if (GetProcessMemoryInfo(hWnd, out _memInfo,
+        (uint)Marshal.SizeOf(_memInfo)))
+    {
+        //! Total System Memory Usage
+        WorkingSetSize = _memInfo.WorkingSetSize / 1048576f;
+    }
 ```
