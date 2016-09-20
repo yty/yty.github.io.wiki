@@ -90,6 +90,9 @@ http://blog.sina.com.cn/s/blog_89d90b7c0102vvd9.html
 无意间看的Genesis黑历史
 http://forum.unity3d.com/threads/new-genesis-3d-engine-unitys-rip-off.212477/ 
 
+虚拟键盘
+http://www.takohi.com/virtual-keyboard-with-unity/
+
 ###shader初始化###
 UNITY_INITIALIZE_OUTPUT(Input, o);
 
