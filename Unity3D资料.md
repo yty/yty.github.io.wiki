@@ -158,3 +158,34 @@ https://www.ptt.cc/bbs/GameDesign/M.1421152685.A.FAB.html
         WorkingSetSize = _memInfo.WorkingSetSize / 1048576f;
     }
 ```
+```
+private static float ofMap(float value, float inputMin, float inputMax, float outputMin, float outputMax, bool clamp)
+    {
+        if (Mathf.Abs(inputMin - inputMax) < Mathf.Epsilon)
+        {
+            print("ofMap: avoiding possible divide by zero, check inputMin and inputMax\n");
+            return outputMin;
+        }
+        else
+        {
+
+            float outVal = ((value - inputMin) / (inputMax - inputMin) * (outputMax - outputMin) + outputMin);
+
+            if (clamp)
+            {
+                if (outputMax < outputMin)
+                {
+                    if (outVal < outputMax) outVal = outputMax;
+                    else if (outVal > outputMin) outVal = outputMin;
+                }
+                else
+                {
+                    if (outVal > outputMax) outVal = outputMax;
+                    else if (outVal < outputMin) outVal = outputMin;
+                }
+            }
+
+            return outVal;
+        }
+    }
+```
