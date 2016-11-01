@@ -1,3 +1,9 @@
+###UNet###
+u3d5.1 unet同步总结
+http://www.cnblogs.com/xianunity/p/5646138.html
+Unity Study
+http://tonytang1990.github.io/2015/07/15/Unity-Study/#Multiplayer_Networking
+
 ###android###
 unity开发android游戏（一）搭建Unity安卓开发环境
 http://blog.csdn.net/chenggong2dm/article/details/20654075
@@ -5,6 +11,9 @@ http://blog.csdn.net/chenggong2dm/article/details/20654075
 Unity开发Android游戏（二）Hello world！
 http://blog.csdn.net/chenggong2dm/article/details/21875185
 
+###Render###
+修改rtt后的结果，未尝试成功
+http://answers.unity3d.com/questions/17788/can-i-use-a-render-target-as-a-shader-property-whe.html
 
 ###VR###
 https://github.com/eseedo/VRCourse/tree/master/Unity%205.3-VR
