@@ -7,5 +7,7 @@
 3，host != server+client?
 情况是这样，如果我创建一个host,在创建一个client,那么如果我在client上执行一个[command]函数来给一个go增加一个随机力。在host上是可以看到这个go收到了相同的随机力影响。但是如果我创建一个server加两个client在做上面的相同操作则server毫无反应。
 
+4,当在server上Spawn物体时，client如何初始化初始位置？
+
  
 
