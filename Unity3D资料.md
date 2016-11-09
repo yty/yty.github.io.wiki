@@ -1,8 +1,26 @@
 ###UNet###
+Unity5网络模块UNet介绍(与作者交流过一些问题，)
+http://www.cnblogs.com/zhouxin/p/5820161.html
+
 u3d5.1 unet同步总结
 http://www.cnblogs.com/xianunity/p/5646138.html
+
 Unity Study
 http://tonytang1990.github.io/2015/07/15/Unity-Study/#Multiplayer_Networking
+
+Create a container and then AssignClientAuthority
+https://forum.unity3d.com/threads/create-a-container-and-then-assignclientauthority.386022/
+
+Animator.SetTrigger/NetworkAnimator.SetTrigger Bug?
+https://forum.unity3d.com/threads/animator-settrigger-networkanimator-settrigger-bug.370984/#post-2796480
+
+Syncing scene object rotation over Unet?
+https://www.reddit.com/r/Unity3D/comments/3s8yt8/syncing_scene_object_rotation_over_unet/
+
+###Water###
+Water wakes in Unity with C#
+http://www.habrador.com/tutorials/water-wakes/2-water-wakes/
+
 
 ###android###
 unity开发android游戏（一）搭建Unity安卓开发环境
