@@ -29,6 +29,15 @@ http://blog.csdn.net/chenggong2dm/article/details/20654075
 Unity开发Android游戏（二）Hello world！
 http://blog.csdn.net/chenggong2dm/article/details/21875185
 
+非常详细的测试unity与android之间的通讯操作
+http://stephen830.iteye.com/blog/2088504
+
+Unity3D：[3]Unity3D与Android交互的问题
+http://jingyan.baidu.com/article/63acb44ad9774b61fcc17ed8.html
+
+unity3d Android客户端与PC服务器实现Socket通信(wifi)
+http://www.cnblogs.com/dwayne/archive/2012/05/22/Android_pc_wifi_socket.html
+
 ###Render###
 修改rtt后的结果，未尝试成功
 http://answers.unity3d.com/questions/17788/can-i-use-a-render-target-as-a-shader-property-whe.html
