@@ -1,3 +1,14 @@
+###AI###
+不错的多人寻路堆积处理，但只有演示没有代码
+http://www.cnblogs.com/jietian331/p/5916568.html
+
+###ANIMATOR###
+动画的StateMachineBehaviours
+http://blog.csdn.net/u010019717/article/details/44760683
+
+Unity手动控制动画播放
+http://www.voidcn.com/blog/yangxun983323204/article/p-6035530.html
+
 ###UNet###
 Unity5网络模块UNet介绍(与作者交流过一些问题，)
 http://www.cnblogs.com/zhouxin/p/5820161.html
@@ -41,6 +52,15 @@ http://www.cnblogs.com/dwayne/archive/2012/05/22/Android_pc_wifi_socket.html
 ###Render###
 修改rtt后的结果，未尝试成功
 http://answers.unity3d.com/questions/17788/can-i-use-a-render-target-as-a-shader-property-whe.html
+
+Unity ZTest 深度测试 & ZWrite 深度写入
+http://www.cnblogs.com/ljx12138/p/5341381.html
+
+在unity里绘图板 制作一个画板的几种思路和原理
+http://blog.csdn.net/shenmifangke/article/details/50698419
+
+Removing Render Texture alpha
+http://varuagdiary.blogspot.jp/2012/01/unity3d-removing-render-texture-alpha.html
 
 ###VR###
 https://github.com/eseedo/VRCourse/tree/master/Unity%205.3-VR
@@ -87,6 +107,15 @@ http://www.cnblogs.com/lidabo/archive/2012/03/12/2392301.html
 terry:通用的深拷贝的方法有局限，unity3d自己的类型无法支持。
 http://forum.unity3d.com/threads/vector3-not-serializable.7766/
 
+byte[]数组和int之间的转换
+http://blog.csdn.net/sunnyfans/article/details/8286906
+
+Unity之路（九）- C#基础语法
+http://blog.sina.com.cn/s/blog_74c22b210101bnbm.html
+
+c# list排序的三种实现方式
+http://www.cnblogs.com/bradwarden/archive/2012/06/19/2554854.html
+
 ###post与request###
 php上传图片分享
 http://blog.csdn.net/he_wen_jian/article/details/41687033
@@ -96,6 +125,9 @@ http://blog.csdn.net/pdw_jsp/article/details/50143757
 
 unity3d 关于断点下载和整个下载(用于更新)
 http://blog.csdn.net/yutyliu/article/details/24346459
+
+unity3d中的http通信 post/get
+http://blog.sina.com.cn/s/blog_693de6100101o0i7.html
 
 ###UI###
 在Unity中使用UGUI修改Mesh绘制几何图形(VertexHelper )
@@ -114,8 +146,15 @@ http://qinyuanpei.com/
 国内不错的unity3d blog 
 http://blog.csdn.net/langresser/article/category/1748961
 
+台湾对shader研究不错的blog
+http://brianchang1981.blogspot.jp/2014/06/forward.html
 
 ### MISC###
+osc
+http://hisasann.github.io/2016/01/27/connect-the-electron-and-unity-in-osc/#🍜
+
+json List<T>的用法
+http://kou-yeung.hatenablog.com/entry/2015/12/31/014611
 
 u3d 平滑lookat 脚本
 http://blog.csdn.net/nnsword/article/details/13060079
