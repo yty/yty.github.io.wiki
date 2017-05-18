@@ -1,3 +1,7 @@
+###公开课###
+2015年的动画新特性
+https://www.youtube.com/watch?time_continue=3380&v=HOURak6BpSo
+
 ###AI###
 不错的多人寻路堆积处理，但只有演示没有代码
 http://www.cnblogs.com/jietian331/p/5916568.html
