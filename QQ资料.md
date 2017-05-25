@@ -7,3 +7,16 @@ AlphaTest快就主要是因为有pixel discard后，PreZ会全部改为PostZ
 ps3主要是因为cell架构特别,要加速的手段需要独立学，而且学了之后其它地方用不到。。
 
 当你画大面积的草地时，或是动物皮毛，人物头发时。。。。。ps4相比xb1就立马就显现出来性能优势了。
+
+***
+
+幽玄 2017/5/25 20:29:15
+
+unity3d的一个双标准
+
+ var p = camera.projectionMatrix 在C#脚本里面,p.GetRow(2).w是shader里面UNITY_MATRIX_P[2].w的两倍。这说明，C#脚本提供的投影矩阵projectionMatrix 用z范围是opengl的(-1,1)的cvv来推导出的，在shader里面提供的投影矩阵UNITY_MATRIX_P用的z范围是(0,1)的cvv来推导出的。
+我之前以为他喵的在光栅化的时候对z值做的映射，看来是错了。
+
+打了个apk，测试结果是shader中UNITY_MATRIX_P[2].w还是用的z值为(0,1)的cvv（dx流）推出的，而不是opengl的(-1,1)
+unity版本：5.4
+测试方法：取camera的n=1,f=100，如果dx的cvv盒来推，应该有P[2].w≈-1.0101，如果是opengl的，P[2].w≈-2.0202，把P[2].w传到frag以float4(0,-P[2].w/2,0,1)输出，如果是暗绿色(0,0.5,0)，说明是dx的；如果是绿色(0,1,0,1)，说明是opengl的。手机上输出是暗绿色，说明用的还是dx那种cvv盒。
