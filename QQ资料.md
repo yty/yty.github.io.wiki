@@ -25,3 +25,4 @@ unity版本：5.4
 
 reversed-z主要是要跟浮点数深度值搭配才能起到效果，因为浮点数的精度分布和1/z的精度分布刚好达成了一种互补。传统的无符号整型z-buff用上reversed-z也没有任何帮助
 
+就要看显卡支持不支持ARB_depth_buffer_float
