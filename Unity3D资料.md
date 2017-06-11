@@ -54,6 +54,9 @@ unity3d Android客户端与PC服务器实现Socket通信(wifi)
 http://www.cnblogs.com/dwayne/archive/2012/05/22/Android_pc_wifi_socket.html
 
 ###Render###
+很有深度的u3d综合教程 2017.06
+http://catlikecoding.com/unity/tutorials/noise-derivatives/
+
 修改rtt后的结果，未尝试成功
 http://answers.unity3d.com/questions/17788/can-i-use-a-render-target-as-a-shader-property-whe.html
 
