@@ -34,6 +34,8 @@ reversed-z主要是要跟浮点数深度值搭配才能起到效果，因为浮�
 中文教材里面把flow翻译成流量，flux通量，circulation环量。
 再说中文，中文里面本来没有通量这个词的，既然flow翻译成了流量，要区分flow，flux才有了通量这个翻译。
 
+![](http://yty.github.io/misc/Other/flow%E8%AF%B4%E6%98%8E.png)
+
 数学上，对于二维场F，F沿着a流向b，F*T（沿着，所以是切线方向T）从a到b的线积分就叫flow，从a流一圈再回到a，就是circulation（左图）
 F经过环从区域A流向区域B，F*N（往外所以是法线方向N）在环上的线积分就叫flux
 
