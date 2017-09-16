@@ -1,3 +1,11 @@
+###在山脉上的一些应用思路###
+https://www.gamedev.net/forums/topic/646350-perlin-noise-for-rivers/
+https://conceptcrawler.wordpress.com/2012/07/05/initial-visual-outcomes/ 
+
+https://heredragonsabound.blogspot.jp/2016/10/mountains.html
+
+
+
 FRACTIONAL BROWNIAN MOTION (fBm)
 
 直愚
