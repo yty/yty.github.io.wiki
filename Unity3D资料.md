@@ -1,3 +1,12 @@
+###OIT###
+https://forum.unity.com/threads/approximated-order-independent-transparency.327299/
+http://unityshader.hatenablog.com/entry/2013/12/30/040056
+https://github.com/candycat1992/OIT_Lab
+
+###MRT###
+UnityShader：MRT多重渲染
+http://blog.csdn.net/ylbs110/article/details/53457576
+
 ###公开课###
 2015年的动画新特性
 https://www.youtube.com/watch?time_continue=3380&v=HOURak6BpSo
