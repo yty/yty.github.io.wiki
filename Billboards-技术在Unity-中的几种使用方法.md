@@ -1,23 +1,20 @@
 关于billboard技术，原理就是计算出来一个始终朝向摄像机的面片，可以在CPU里计算，也可以在GPU里实现。应用的场合很多：
 
  	
-游戏角色的头顶文字，血条
-
- 	
-场景的树，草
-
- 	
-特效粒子片
-
- 	
-3d场景里的2d角色
+* 游戏角色的头顶文字，血条	
+* 场景的树，草	
+* 特效粒子片	
+* 3d场景里的2d角色
 
 
-world space计算
+### world space计算
 
 
 思路：shader中传入面片的中心点的世界坐标，以及摄像机的right和up在world space的方向，中心点直接沿着right和up方向计算四个顶点的世界坐标，定点数据中包含了每个顶点的偏移信息。然后乘以ViewProjection矩阵，作为输出。
 这里有个trick的地方，就是从object space 到world space是没有旋转的，只有偏移，所以摄像机在世界空间的right就是模型空间的right。MV的逆矩阵相当于View到Object的变换，转置是为了去列向量好取。
+
+***
+
             CGPROGRAM
             #pragma vertex vert
             #pragma fragment frag
@@ -64,6 +61,9 @@ world space计算
             ENDCG
 
 unity c#中生成mesh的代码
+
+***
+
         Vector3[] vertices = new Vector3[4]
         {
             worldPos,
@@ -103,6 +103,9 @@ clip space计算
 
 思路：还是传入中心点的世界坐标，以及4个顶点的偏移信息。把中心点转到
 clip space，然后按照偏移信息缩放。这个适用的场合是面片不随距离摄像机的远近而缩放。
+
+***
+
             CGPROGRAM
             #pragma vertex vert
             #pragma fragment frag
@@ -147,18 +150,24 @@ clip space，然后按照偏移信息缩放。这个适用的场合是面片不�
             }
             ENDCG
 
-view space计算
+### view space计算
 
 
 上面两种方式都是通过传入中心点坐标到shader进行计算，但是有时候并不能获得面片的中心点坐标，比如Unity中的SpriteRenderer，这时候的思路是：把中心点即（0，0，0，1）（Object space）转到View Space，然后顶点再做偏移。
+
+***
+
                 o.pos = mul(UNITY_MATRIX_P, 
                   mul(UNITY_MATRIX_MV, float4(0.0, 0.0, 0.0, 1.0))
                   + float4(i.vertex.x, i.vertex.y, 0.0, 0.0));
 
-CPU计算
+### CPU计算
 
 
 思路：面片的位置发生变化，或者摄像机发生变化的时候，重新计算一下面片的旋转，让它始终朝向摄像机
+
+***
+
     private void CalcBillboard()
     {
         if(instance != null)
