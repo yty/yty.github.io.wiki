@@ -98,7 +98,7 @@ unity c#中生成mesh的代码
         meshFilter.mesh.uv = uvs;
         meshFilter.mesh.uv2 = uv2s;
 
-clip space计算
+### clip space计算
 
 
 思路：还是传入中心点的世界坐标，以及4个顶点的偏移信息。把中心点转到
