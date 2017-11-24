@@ -1,3 +1,12 @@
+###自定义材质面板###
+http://blog.csdn.net/candycat1992/article/details/51417965
+
+###Glow###
+http://vfxmike.blogspot.jp/2015/03/graphics-blitting-in-unity-part-1.html
+
+###GrassAnim###
+https://forum.unity.com/threads/shader-moving-trees-grass-in-wind-outside-of-terrain.230911/
+
 ###OIT###
 https://forum.unity.com/threads/approximated-order-independent-transparency.327299/
 http://unityshader.hatenablog.com/entry/2013/12/30/040056
@@ -6,6 +15,9 @@ https://github.com/candycat1992/OIT_Lab
 ###MRT###
 UnityShader：MRT多重渲染
 http://blog.csdn.net/ylbs110/article/details/53457576
+
+有关Unity3D的OnRenderImage()和Blit()的一些问题
+http://blog.csdn.net/yaokang522/article/details/46789913
 
 ###公开课###
 2015年的动画新特性
