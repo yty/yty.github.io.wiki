@@ -12,3 +12,6 @@ http://blog.csdn.net/mad1989/article/details/8699147
 
 ##如何将游戏从Unity导到iOS设备上##
 http://www.gameres.com/msg_288899.html
+
+##Unity发布至IOS的流程（踩坑记录）##
+http://blog.csdn.net/qq992817263/article/details/53783192
