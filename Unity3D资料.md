@@ -270,6 +270,15 @@ https://www.ptt.cc/bbs/GameDesign/M.1421152685.A.FAB.html
     }
 ```
 ```
+public static bool IsDestroyed(this GameObject gameObject)
+         {
+
+             return gameObject == null && !ReferenceEquals(gameObject, null);
+         }
+
+```
+
+```
 private static float ofMap(float value, float inputMin, float inputMax, float outputMin, float outputMax, bool clamp)
     {
         if (Mathf.Abs(inputMin - inputMax) < Mathf.Epsilon)
