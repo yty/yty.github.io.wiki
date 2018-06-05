@@ -2,6 +2,10 @@
 
 https://www.cnblogs.com/flower1990/p/7466882.html
 
+librdkafka的安装和使用
+
+http://www.voidcn.com/article/p-vfnitgbs-bmq.html
+
 如何在.net中使用Apache Kafka
 
 http://baijiahao.baidu.com/s?id=1585923852407168643&wfr=spider&for=pc
