@@ -35,6 +35,19 @@ https://madewith.unity.com/stories/making-things-grow-addendum
 https://madewith.unity.com/games/prune
 
 ###AI###
+
+Unity3D 从入门到放弃 ——巡逻兵 观察者模式
+https://blog.csdn.net/toupiofrivia/article/details/70247047
+
+Unity3D 从入门到放弃（六）-----巡逻兵
+https://blog.csdn.net/mycodecodecodecode/article/details/70209904
+
+Unity游戏开发 怪物巡逻AI
+https://blog.csdn.net/c252270036/article/details/77414141
+
+NavMeshAgent 导航网格代理组件
+http://www.manew.com/blog-1591-20787.html
+
 不错的多人寻路堆积处理，但只有演示没有代码
 http://www.cnblogs.com/jietian331/p/5916568.html
 
@@ -102,6 +115,26 @@ Removing Render Texture alpha
 http://varuagdiary.blogspot.jp/2012/01/unity3d-removing-render-texture-alpha.html
 
 ###VR###
+Unity SteamVR插件集成
+https://www.cnblogs.com/czaoth/p/5610573.html
+Steam VR的使用（二）
+http://www.cnblogs.com/jqg-aliang/p/5735177.html
+
+SteamVR(HTC Vive) Unity插件深度分析（九）
+http://gad.qq.com/article/detail/27781
+
+HTC VIVE开发笔记（四）Interaction System插件手柄交互基础
+https://blog.csdn.net/u011310341/article/details/78459291
+
+unity开发HTC VIVE虚拟现实应用入坑笔记（三）——InteractionSystem
+https://blog.csdn.net/sinat_28962939/article/details/78338191
+
+关于SteamVR插件内置的交互系统InteractionSystem
+https://blog.csdn.net/weixin_39875231/article/details/78597701
+
+Interaction System使用入门之瞬移
+https://blog.csdn.net/nicolelili1/article/details/74130275
+
 https://github.com/eseedo/VRCourse/tree/master/Unity%205.3-VR
 
 https://developer.oculus.com/documentation/game-engines/latest/concepts/unity-ovrplugin-132/
@@ -169,6 +202,15 @@ unity3d中的http通信 post/get
 http://blog.sina.com.cn/s/blog_693de6100101o0i7.html
 
 ###UI###
+
+UGUI 实现界面 渐隐渐现 FadeIn/Out 效果
+https://blog.csdn.net/u010019717/article/details/46799383
+
+Unity自定义UI组件(十一) 雷达图、属性图
+https://blog.csdn.net/qq_29579137/article/details/76146908?locationNum=3&fps=1
+做一个年月日选择器
+https://www.cnblogs.com/sangblog/p/6995534.html
+
 在Unity中使用UGUI修改Mesh绘制几何图形(VertexHelper )
 http://www.cnblogs.com/jeason1997/p/5130413.html
 
@@ -189,6 +231,22 @@ http://blog.csdn.net/langresser/article/category/1748961
 http://brianchang1981.blogspot.jp/2014/06/forward.html
 
 ### MISC###
+
+Unity3D让物体从规定时间内移动到某一位置
+https://blog.csdn.net/yuxikuo_1/article/details/49785807
+
+Unity5中lightmap的坑
+https://blog.csdn.net/wolf96/article/details/50877641
+
+unity开发：UDP socket网络连接
+https://blog.csdn.net/u012234115/article/details/46483885
+ 
+一个优秀的Unity3d开发者必备的几种设计模式
+https://www.cnblogs.com/zhaoqingqing/p/4288454.html
+
+关于RectTransform的一些研究
+https://blog.csdn.net/hany3000/article/details/46385005
+
 osc
 http://hisasann.github.io/2016/01/27/connect-the-electron-and-unity-in-osc/#🍜
 
