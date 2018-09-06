@@ -1,3 +1,6 @@
+###自动生成目录保存永久参数文件###
+https://www.jianshu.com/p/ae08e7edeb56
+
 ###自定义2d数组###
 https://forum.unity.com/threads/show-int-multidimensional-array-in-custom-editor-field.355932/
 
