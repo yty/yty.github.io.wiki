@@ -1,3 +1,6 @@
+###obi rope 绳子介绍###
+http://www.itdaan.com/blog/2017/07/09/1f9986e5ecae28af656d7875f73d73bc.html
+
 ###自动生成目录保存永久参数文件###
 https://www.jianshu.com/p/ae08e7edeb56
 
