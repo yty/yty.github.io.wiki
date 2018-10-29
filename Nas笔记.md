@@ -18,3 +18,7 @@ https://www.046569.com/
 
 5.一个不怕死的
 https://blog.csdn.net/timhuang1893/article/details/82432519
+
+6.台湾gitea大佬
+
+http://ahbbz.minister.fun/shxiz_bos3I/_10_Gitea_Gitlab_Jenkins_/
