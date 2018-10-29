@@ -6,3 +6,12 @@
 
 2.存储池和存储空间的创建顺序区别。
 https://post.smzdm.com/p/670972/
+
+3.安装gitlab,mac下必须要命名id_rsa
+https://www.jianshu.com/p/e19c989442d4
+
+4.gitlab在群晖下的各种坑
+
+https://www.v2ex.com/t/471285
+
+https://www.046569.com/
