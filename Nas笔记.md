@@ -29,6 +29,9 @@ http://ahbbz.minister.fun/shxiz_bos3I/_10_Gitea_Gitlab_Jenkins_/
 https://www.chiphell.com/thread-821248-1-3.html
 
 
+8.gitlab.rb的生成
+https://blog.csdn.net/u011241606/article/details/51471367
+
 ***
 
 ## PuTTY 笔记
