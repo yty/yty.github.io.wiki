@@ -49,4 +49,7 @@ https://www.chiphell.com/thread-821248-1-3.html
 7.生成完成后，可使用cat id_rsa.pub来查看你的key,我们把他复制到gitlab的SSH keys 里结束。
  
 
+如果遇到ssh git@192.168.1.2 提示输入密码始终不正确的情况，需要检查sshd_config的设置。因为默认设置是允许root登陆，但禁止用密码方式。
+
+[可参考此链接](https://www.cnblogs.com/miaodi/p/6718950.html)
 
