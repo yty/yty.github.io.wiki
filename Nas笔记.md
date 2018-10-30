@@ -22,3 +22,31 @@ https://blog.csdn.net/timhuang1893/article/details/82432519
 6.台湾gitea大佬
 
 http://ahbbz.minister.fun/shxiz_bos3I/_10_Gitea_Gitlab_Jenkins_/
+
+
+7.如果确定自己是否是公网ip
+
+https://www.chiphell.com/thread-821248-1-3.html
+
+
+***
+
+## PuTTY 笔记
+
+1，下载https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+
+2，安装后运行PuTTY,进行Host Name的ip设置（我的nas）
+
+3，点击Open,会提示你如果信任此主机，点击是，如果只想进行一次行连接，选择否。（也就是将密钥添加不添加到缓存），如果不信任还可以选择取消。
+
+4，执行后会提示Server unexpectedly closed network connection，然后我们去Connection里的SSH/Auth/GSSAPI取消里面的Attemp GSSAPI authentication(SSH-2 only)在次连接即可。
+
+5，注意登陆的用户是我nas的登陆用户而不是gitlab的。
+
+6登陆完成后，可以输入ssh-keygen -t rsa -C 来生成你的key,后面要输入密码。[可参考此链接](https://www.jianshu.com/p/94b39f278214)
+
+
+7.生成完成后，可使用cat id_rsa.pub来查看你的key,我们把他复制到gitlab的SSH keys 里结束。
+ 
+
+
