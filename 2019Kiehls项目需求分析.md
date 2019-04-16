@@ -5,16 +5,20 @@ https://www.yuacp.com/kiehls/animal/list
 
 json返回结果:
 ```
-[
+{
+  "items": [
     {
-        "animalId": "1",
-        "animalBgColorId": "1"
+      "animalId": 1,
+      "animalBgColorId": 2,
+      "animalName": youname   //-> 默认为体验者的微信名字，可修改成其他名字。（需要过滤特殊符号）
     },
     {
-        "animalId": "11",
-        "animalBgColorId": "11"
+      "animalId": 3,
+      "animalBgColorId": 4，
+      "animalName": youname
     }
-]
+  ]
+}
 ```
 ### 动物id表
 ***
