@@ -1,3 +1,18 @@
+
+
+###vector field###
+
+用Blender制作Unity Visual Effect Graph的Vector Field
+https://zhuanlan.zhihu.com/p/49301381
+
+Visual Effect Graph初步探索
+https://www.bilibili.com/read/cv1888638/
+
+粒子特效教程 | GPU粒子力场
+https://connect.unity.com/p/li-zi-te-xiao-jiao-cheng-gpuli-zi-li-chang
+
+https://www.veyvin.com/visual-effect-graph-%E4%BD%BF%E7%94%A8-vector-filed-%E6%94%B9%E5%8F%98%E7%B2%92%E5%AD%90%E8%BF%90%E5%8A%A8%E8%BD%A8%E8%BF%B9/
+
 ###obi rope 绳子介绍###
 http://www.itdaan.com/blog/2017/07/09/1f9986e5ecae28af656d7875f73d73bc.html
 
