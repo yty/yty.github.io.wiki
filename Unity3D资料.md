@@ -2,6 +2,12 @@
 
 ###vector field###
 
+u3d的 vector field 3d
+https://www.youtube.com/watch?v=gPNdnIMbe8o
+
+p5的 vector field noise
+https://www.youtube.com/watch?v=BjoM9oKOAKY&feature=youtu.be
+
 用Blender制作Unity Visual Effect Graph的Vector Field
 https://zhuanlan.zhihu.com/p/49301381
 
