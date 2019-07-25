@@ -1,3 +1,11 @@
+齐天大圣(76450106) 2019/7/24 15:32:46
+
+shader里面能取到相机的fov吗？
+
+atan(1/CameraProjection[1][1]) *2.0 *180/UNITY_PI
+
+
+
 夏瑾(1687011021)  21:01:55
 
 fixed3 normaltex = UnpackNormal(tex2D(_Normal,i.uv));
