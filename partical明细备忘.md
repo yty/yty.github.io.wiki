@@ -12,7 +12,7 @@
 
 （以上已付4W）
 
-* ColorDetectionCar 2W (已付)
+* ColorDetectionCar 2W (已付50%)
 * ARSufaceUnisoc 1W (未付，以后同类5k基础费，每增加一个符号增加1k)
 * ShoesMapping 3W (待定)
 * iCity Vr (老项目修改，待定，最低5k)
