@@ -17,5 +17,5 @@
 * ShoesMapping 3W (待定)
 * iCity Vr (老项目修改，待定，最低5k)
 * DigitalWall (不改2W,改3w-4w)
-
+* Vive2Layer360VideoPlayer(5k，已付0)
 
