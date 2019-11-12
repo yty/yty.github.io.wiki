@@ -14,3 +14,4 @@
 
 * ObjectTableUsunProductionCapacity(18k,已付款9k)
 * ObjectTableSenseRealty4k（如果客户不做付3k，如果做看内容负责度，预计5k-10k）
+* ObjectTableUrbanWaterSupplySimulation(12k,已付款0)
