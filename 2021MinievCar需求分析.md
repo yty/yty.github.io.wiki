@@ -6,7 +6,7 @@
 
 # 软件部分
 
-### 1.0版本，周期1月低。费用预估3w
+### 1.0版本，周期1月底。费用预估3w
 客户需求：
 ```
 一、4款基础车色+1款改色膜-组成基础的5大主题
@@ -26,7 +26,7 @@
 2、平板程序x1，选择和预览拼装结果，无场景。提交web端当前用户选择的汽车信息，同时与大屏程序通信。
 3、大屏程序x1，根据拼装数据动态生成汽车。并设定汽车进入和退出机制，暂定最多存在3辆。
 ```
-###  2.0版本，周期2月低。费用预估3w
+###  2.0版本，周期2月底。费用预估3w
 ```
 1、待机状态下增加赛博朋克城市场景,设定固定镜头。(根据场景机器消耗，大概率需要做场景的卸载加载，过程中需要等待)
 2、进一步优化汽车和所有配件模型。(需考虑同时存在10辆以内的情况)
@@ -51,12 +51,13 @@
 ```
 1.获取当前历史车辆数量接口
  ```
-http://xxx.com/app/queryCarHistoryCount
+http://xxx.com/app/queryCarHistoryCount?type=Offline
+type为string:Online、Offline、ALL
  ```
 2.获取历史车辆信息web接口
  ```
-http://xxx.com/app/queryCarHistoryData?beginId=1&endId=10
-
+http://xxx.com/app/queryCarHistoryData?type=Offline&beginId=1&endId=10
+type为string:Online、Offline、ALL
 {
     "msg": "",
     "status": 0,
